@@ -1,0 +1,20 @@
+// 1. Top 5 Crop-Damaging Storm Types
+Weather
+| where DamageCrops > 0
+| summarize TotalCropDamage = sum(DamageCrops), AffectedEvents = count() by EventType
+| top 5 by TotalCropDamage desc
+
+// 2. Daily Casualty & Severity Trend (Calculated Column + Time Binning)
+Weather
+| extend TotalCasualties = InjuriesDirect + InjuriesIndirect + DeathsDirect + DeathsIndirect
+| where TotalCasualties > 0
+| summarize DailyCasualties = sum(TotalCasualties), SevereEvents = count() by bin(StartTime, 1d), EventType
+| sort by DailyCasualties desc
+| take 10
+
+// 3. Stored Function for Reusable Event Type Filtering
+.create-or-alter function GetStormImpact(targetEvent:string) {
+    Weather
+    | where EventType == targetEvent
+    | summarize TotalEvents = count(), TotalCropDamage = sum(DamageCrops), TotalPropertyDamage = sum(DamageProperty)
+}
