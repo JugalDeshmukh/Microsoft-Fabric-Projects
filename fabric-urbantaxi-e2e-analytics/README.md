@@ -48,7 +48,6 @@ An end-to-end **Data Engineering and Business Intelligence** solution built on *
 ```text
 ├── docs/          # Full step-by-step technical implementation guide (Urban_Taxi_Project_Guide.pdf) and architecture diagram
 ├── sql/           # T-SQL DDL/DML scripts for staging cleanup, metadata audit logging, and presentation layer stored procedures
-├── pipelines/     # Exported Fabric Data Factory pipeline JSON definitions
 ├── screenshots/   # End-to-end execution proofs covering pipelines, Dataflows Gen2, semantic model, and the final Power BI dashboard
 └── README.md      # Project documentation
 ```
