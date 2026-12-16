@@ -1,6 +1,6 @@
 # Microsoft Fabric End-to-End Data Engineering & Analytics Portfolio
 
-A curated portfolio of end-to-end **Data Engineering, Real-Time Intelligence, and Business Intelligence** solutions built on **Microsoft Fabric**. Each project demonstrates production-oriented architectures—spanning **Medallion Lakehouse & Warehouse designs**, **Real-Time Eventstreams & KQL analytics**, **metadata-driven incremental pipelines**, and **Direct Lake Power BI semantic models**[cite: 20, 23].
+A curated portfolio of end-to-end **Data Engineering, Real-Time Intelligence, and Business Intelligence** solutions built on **Microsoft Fabric**. Each project demonstrates production-oriented architectures—spanning **Medallion Lakehouse & Warehouse designs**, **Real-Time Eventstreams & KQL analytics**, **metadata-driven incremental pipelines**, and **Direct Lake Power BI semantic models**.
 
 ---
 
@@ -8,13 +8,13 @@ A curated portfolio of end-to-end **Data Engineering, Real-Time Intelligence, an
 
 | Project Folder | Domain & Focus | Core Fabric Capabilities |
 | :--- | :--- | :--- |
-| **[`Pharma Diversion Detection RealTime Analytics`](./Pharma%20Diversion%20Detection%20RealTime%20Analytics)** | Healthcare & Regulatory Compliance | Lambda Architecture, Eventstream, PySpark, Data Activator, Power BI[cite: 23] |
-| **[`Pharma Sales Intelligence E2E Fabric Project`](./Pharma%20Sales%20Intelligence%20E2E%20Fabric%20Project)** | Pharmaceutical Commercial & Sales | Medallion Architecture, Data Factory Pipelines, T-SQL Stored Procedures, Direct Lake, Power BI[cite: 20, 21, 23] |
-| **[`realtime-banking-fraud-detection`](./realtime-banking-fraud-detection)** | Financial Services & Risk Monitoring | Eventstream, Eventhouse, KQL (Kusto Query Language), Automated Alerting, Power BI[cite: 23] |
-| **[`fabric-urbantaxi-e2e-analytics`](./fabric-urbantaxi-e2e-analytics)** | Mobility & Transportation Analytics | OneLake, Lakehouse, Data Warehouse, Dataflows Gen2, Metadata-Driven Incremental Loading, Direct Lake[cite: 23] |
-| **[`fabric-kql-weather-analytics`](./fabric-kql-weather-analytics)** | Streaming Telemetry & Environmental Data | Real-Time Intelligence, Eventhouse, KQL Queries & Dashboards[cite: 23] |
-| **[`fabric-retail-lakehouse-powerbi`](./fabric-retail-lakehouse-powerbi)** | Retail & Merchandising Analytics | Lakehouse Modeling, Power Query / Dataflows, Star Schema, Power BI Reporting[cite: 23] |
-| **[`microsoft-fabric-onelake-lakehouse-lab`](./microsoft-fabric-onelake-lakehouse-lab)** | Core Lakehouse & OneLake Engineering | OneLake Shortcuts, Delta Tables, Spark Notebooks, SQL Analytics Endpoint[cite: 23] |
+| **[`Pharma Diversion Detection RealTime Analytics`](./Pharma%20Diversion%20Detection%20RealTime%20Analytics)** | Healthcare & Regulatory Compliance | Lambda Architecture, Eventstream, PySpark, Data Activator, Power BI |
+| **[`Pharma Sales Intelligence E2E Fabric Project`](./Pharma%20Sales%20Intelligence%20E2E%20Fabric%20Project)** | Pharmaceutical Commercial & Sales | Medallion Architecture, Data Factory Pipelines, T-SQL Stored Procedures, Direct Lake, Power BI |
+| **[`realtime-banking-fraud-detection`](./realtime-banking-fraud-detection)** | Financial Services & Risk Monitoring | Eventstream, Eventhouse, KQL (Kusto Query Language), Automated Alerting, Power BI |
+| **[`fabric-urbantaxi-e2e-analytics`](./fabric-urbantaxi-e2e-analytics)** | Mobility & Transportation Analytics | OneLake, Lakehouse, Data Warehouse, Dataflows Gen2, Metadata-Driven Incremental Loading, Direct Lake |
+| **[`fabric-kql-weather-analytics`](./fabric-kql-weather-analytics)** | Streaming Telemetry & Environmental Data | Real-Time Intelligence, Eventhouse, KQL Queries & Dashboards|
+| **[`fabric-retail-lakehouse-powerbi`](./fabric-retail-lakehouse-powerbi)** | Retail & Merchandising Analytics | Lakehouse Modeling, Power Query / Dataflows, Star Schema, Power BI Reporting |
+| **[`microsoft-fabric-onelake-lakehouse-lab`](./microsoft-fabric-onelake-lakehouse-lab)** | Core Lakehouse & OneLake Engineering | OneLake Shortcuts, Delta Tables, Spark Notebooks, SQL Analytics Endpoint |
 
 ---
 
