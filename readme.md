@@ -30,5 +30,5 @@ A curated portfolio of end-to-end **Data Engineering, Real-Time Intelligence, an
 ## 👤 Author
 
 **Jugal Deshmukh**  
-Data & AI Professional | Microsoft Certified: Fabric Analytics Engineer (DP-600) & Fabric Data Engineer (DP-700)  
+Data & AI Professional | Microsoft Certified: Fabric Analytics Engineer (DP-600), Fabric Data Engineer (DP-700) & SQL AI Developer Associate (DP-800). 
 [LinkedIn](https://www.linkedin.com/in/jugaldeshmukhdataanalyst-powerbi-msfabric) • [GitHub](https://github.com/JugalDeshmukh)
