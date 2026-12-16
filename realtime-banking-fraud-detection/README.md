@@ -9,9 +9,12 @@ This project implements a Lambda-style architecture consisting of:
 
 Python → Eventstream → Hot Path + Cold Path → Fraud Alerts → Dashboards
 
-## 🏗️ Architecture
+## 🏗️ Architecture Diagram
 
-![Architecture](architecture/architecture-diagram.png)
+![System Architecture](./architecture_diagram.jpg)
+
+
+
 
 ## 🛠️ Technology Stack
 
@@ -82,6 +85,13 @@ No credentials are stored in this repository.
 This project uses synthetic banking data and is intended for
 educational/portfolio purposes.
 
-## 👨‍💻 Author
+## Project Screenshots
 
-Jugal Deshmukh
+Link : https://github.com/JugalDeshmukh/Microsoft-Fabric-Projects/tree/67d81b746b0c25769516c0071cd1aa1d0b165e12/realtime-banking-fraud-detection/project_screenshots
+
+## Author
+
+**Jugal Deshmukh**
+
+Data & AI Professional \| Microsoft Fabric \| Power BI \| Python \| SQL
+\| Generative AI
