@@ -35,7 +35,7 @@ Pharma Sales Intelligence E2E Fabric Project/
 ├── architecture_diagram.jpg                            # End-to-end Medallion architecture diagram
 ├── data_dictionary_pharma_sales.pdf                    # Schema definitions, field descriptions & business rules
 ├── readme.md                                           # Project documentation
-└── requirements.txt.txt                                # Environment setup & data generation dependencies
+└── requirements.txt                                # Environment setup & data generation dependencies
 ```
 
 ## Setup
