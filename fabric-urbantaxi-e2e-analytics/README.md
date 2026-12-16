@@ -16,6 +16,9 @@ An end-to-end **Data Engineering and Business Intelligence** solution built on *
 [OneLake Landing Zone] ──(Copy Activity)──▶ [Staging Warehouse (stg)] ──(Dataflow Gen2 / T-SQL SP)──▶ [Presentation Warehouse (dbo)] ──(Semantic Model)──▶ [Power BI Executive Report]
    Parquet & CSV Files                        Outlier Removal & Audit Logs                            Star-Ready Curated Table                        KPI Measures & Slicers
 ```
+## Architecture Diagram
+
+![System Architecture](./architecture-diagram.jpg)
 
 ---
 
@@ -59,3 +62,14 @@ An end-to-end **Data Engineering and Business Intelligence** solution built on *
 - **Metadata-Driven Incremental Loading:** Queries `metadata.processing_log` at runtime to automatically determine and ingest the next chronological month without manual parameter edits.
 - **T-SQL Set-Based Presentation Load:** Replaced row-by-row Dataflow Gen2 transformations with the `dbo.process_presentation` stored procedure for faster warehouse-to-warehouse processing.
 - **Automated Semantic Model Refresh:** Chained a semantic model refresh activity at the end of `pl_orchestrate_urbantaxi` so Power BI reports reflect newly ingested monthly data immediately.
+
+## Project Screenshots
+
+Link : https://github.com/JugalDeshmukh/Microsoft-Fabric-Projects/tree/4011908b798481034b513c9e5a44b869ba3d3df6/fabric-urbantaxi-e2e-analytics/screenshots
+
+## Author
+
+**Jugal Deshmukh**
+
+Data & AI Professional \| Microsoft Fabric \| Power BI \| Python \| SQL
+\| Generative AI
