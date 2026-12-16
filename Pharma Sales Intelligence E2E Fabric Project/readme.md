@@ -17,5 +17,5 @@ The platform uses a medallion data movement strategy within Microsoft Fabric:
 
 ## Architecture Diagram
 
-![System Architecture](./architecture_diagram.png)
+![System Architecture](./architecture_diagram.jpg)
 
