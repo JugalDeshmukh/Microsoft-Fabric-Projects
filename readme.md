@@ -20,7 +20,7 @@ A curated portfolio of end-to-end **Data Engineering, Real-Time Intelligence, an
 
 ## 🛠️ Core Technologies & Patterns Covered
 
-- **Storage & Architecture:** OneLake, Lakehouse (Delta Parquet), Data Warehouse, Bronze-Silver-Gold Medallion & Lambda Architectures[cite: 20, 21]
+- **Storage & Architecture:** OneLake, Lakehouse (Delta Parquet), Data Warehouse, Bronze-Silver-Gold Medallion & Lambda Architectures
 - **Ingestion & Orchestration:** Fabric Data Factory Pipelines, Dynamic Expressions, Metadata Audit Logging, Dataflows Gen2, Eventstream
 - **Transformation & Querying:** T-SQL Stored Procedures, PySpark, Kusto Query Language (KQL), Power Query (M)
 - **Analytics & Governance:** Power BI Semantic Models (Direct Lake & Import), DAX Time-Intelligence, Data Activator Automated Alerting
