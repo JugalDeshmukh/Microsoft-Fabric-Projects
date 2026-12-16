@@ -14,3 +14,8 @@ The platform uses a medallion data movement strategy within Microsoft Fabric:
 4. **Semantic Model & Reporting (Direct Lake)**: Direct Lake mode Power BI semantic model featuring dynamic DAX KPIs for executive and commercial portfolio tracking.
 
 ---
+
+## Architecture Diagram
+
+![System Architecture](./architecture_diagram.png)
+
