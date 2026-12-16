@@ -18,7 +18,7 @@ An end-to-end **Data Engineering and Business Intelligence** solution built on *
 ```
 ## Architecture Diagram
 
-![System Architecture](./architecture-diagram.jpg)
+![System Architecture](./architecture-diagram.png)
 
 ---
 
