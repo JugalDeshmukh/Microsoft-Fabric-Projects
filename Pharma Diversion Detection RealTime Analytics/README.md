@@ -28,7 +28,7 @@ reporting.
 -   **Gold / Action Layer:** Data Activator alerts and Power BI Direct
     Lake reporting.
 
-## Architecture
+## Architecture Workflow
 
 ``` text
 Synthetic Prescription Stream
@@ -54,6 +54,10 @@ Synthetic Prescription Stream
 Data Activator       Power BI Direct Lake
   / Reflex            + KQL Dashboard
 ```
+## Architecture Diagram
+
+![System Architecture](./architecture_diagram.jpg)
+
 
 ## Project Objectives
 
