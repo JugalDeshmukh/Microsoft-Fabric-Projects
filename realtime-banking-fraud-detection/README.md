@@ -50,21 +50,9 @@ Detects unusually large purchases.
 
 Detects suspicious micro-transactions.
 
-## 🤖 Machine Learning
+## Project Screenshots
 
-Describe your actual model here.
-
-## 📊 Dashboards
-
-### Power BI
-
-![Dashboard](screenshots/06_powerbi_dashboard.png)
-
-### Real-Time Dashboard
-
-![Dashboard](screenshots/07_realtime_dashboard.png)
-
-## ⚡ Real-Time Flow
+Link : https://github.com/JugalDeshmukh/Microsoft-Fabric-Projects/tree/67d81b746b0c25769516c0071cd1aa1d0b165e12/realtime-banking-fraud-detection/project_screenshots
 
 ...
 
@@ -84,10 +72,6 @@ No credentials are stored in this repository.
 
 This project uses synthetic banking data and is intended for
 educational/portfolio purposes.
-
-## Project Screenshots
-
-Link : https://github.com/JugalDeshmukh/Microsoft-Fabric-Projects/tree/67d81b746b0c25769516c0071cd1aa1d0b165e12/realtime-banking-fraud-detection/project_screenshots
 
 ## Author
 
