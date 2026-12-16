@@ -359,7 +359,7 @@ privacy, governance, auditability, and regulatory controls.
 -   Power BI Direct Lake
 -   Real-Time Dashboards
 -   Data Engineering
--   AI / Compliance Analytics
+-   Compliance Analytics
 
 ## Project Outcome
 
