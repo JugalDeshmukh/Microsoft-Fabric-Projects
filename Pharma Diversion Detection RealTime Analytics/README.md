@@ -247,7 +247,7 @@ The dashboard uses live refresh for dynamic operational monitoring.
 10. Monitor live events through KQL Dashboard
 ```
 
-## Suggested GitHub Structure
+## GitHub Structure
 
 ``` text
 Microsoft-Fabric-Pharma-RealTime-Analytics/
@@ -371,6 +371,10 @@ BI visualization.
 It provides a practical demonstration of how modern data platforms can
 combine **real-time operational monitoring with historical ML-based
 analysis** in one Fabric environment.
+
+## Project Screenshots
+
+Link : https://github.com/JugalDeshmukh/Microsoft-Fabric-Projects/tree/bd9007220b671b1d5d49d7ca6bb80dbe8bfe8b2e/Pharma%20Diversion%20Detection%20RealTime%20Analytics/screenshots
 
 ## Author
 
